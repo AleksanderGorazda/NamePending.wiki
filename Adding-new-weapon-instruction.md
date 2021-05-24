@@ -1,0 +1,8 @@
+This page is created as an instruction as to how quickly as easily add new weapon to NamePending.
+
+1. Add your model to your scene and scale it properly
+2. Create a WeaponObject and add to it all required components (weapon model, RaycastWeapon script)
+3. Adjust everything inside RaycastWeapon script
+4. Move WeaponObject to correct pivot point
+5. Create animation cycle with different animation clips
+6. Set transform of pivot and hands during animation
