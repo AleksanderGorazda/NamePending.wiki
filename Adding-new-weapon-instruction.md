@@ -5,4 +5,5 @@ This page is created as an instruction as to how quickly as easily add new weapo
 3. Adjust everything inside RaycastWeapon script
 4. Move WeaponObject to correct pivot point
 5. Create animation cycle with different animation clips
-6. Set transform of pivot and hands during animation
+6. Create a WeaponSlot that fits with new animation
+7. Set transform of pivot and hands during animation
