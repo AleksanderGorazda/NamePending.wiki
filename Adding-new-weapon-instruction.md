@@ -9,3 +9,4 @@ This page is created as an instruction as to how quickly as easily add new weapo
 5. Create animation cycle with different animation clips
 6. Create a WeaponSlot that fits with new animation
 7. Set transform of pivot and hands during animation
+8. Set all animations correctly (if you're having problems try to set animation in preview, copy the values and the paste them in record)
