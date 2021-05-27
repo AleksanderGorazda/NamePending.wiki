@@ -1,5 +1,7 @@
 This page is created as an instruction as to how quickly as easily add new weapon to NamePending.
 
+# check kiwicoder discord (animation rigging, pinned comment)
+
 1. Add your model to your scene and scale it properly
 2. Create a WeaponObject and add to it all required components (weapon model, RaycastWeapon script)
 3. Adjust everything inside RaycastWeapon script
